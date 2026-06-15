@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国产 AI 模型套餐对比 · 10 厂商全景</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          minimax: { DEFAULT: '#7c3aed', soft: '#f5f3ff', ring: '#c4b5fd' },
+          zhipu:   { DEFAULT: '#0284c7', soft: '#f0f9ff', ring: '#7dd3fc' },
+          kimi:    { DEFAULT: '#d97706', soft: '#fffbeb', ring: '#fcd34d' },
+          baichuan:{ DEFAULT: '#059669', soft: '#ecfdf5', ring: '#6ee7b7' },
+          doubao:  { DEFAULT: '#e11d48', soft: '#fff1f2', ring: '#fda4af' },
+          ernie:   { DEFAULT: '#dc2626', soft: '#fef2f2', ring: '#fca5a5' },
+          hunyuan: { DEFAULT: '#0891b2', soft: '#ecfeff', ring: '#67e8f9' },
+          qwen:    { DEFAULT: '#0d9488', soft: '#f0fdfa', ring: '#5eead4' },
+          xiaomi:  { DEFAULT: '#4f46e5', soft: '#eef2ff', ring: '#a5b4fc' },
+          spark:   { DEFAULT: '#65a30d', soft: '#f7fee7', ring: '#bef264' },
+        },
+        fontFamily: {
+          sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','PingFang SC','Hiragino Sans GB','Microsoft YaHei','sans-serif'],
+          mono: ['ui-monospace','SFMono-Regular','Menlo','Consolas','monospace'],
+        },
+      },
+    },
+  }
+</script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+<!-- ===================== Header ===================== -->
+<header class="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+    <div>
+      <h1 class="text-xl font-semibold tracking-tight text-slate-900">国产 AI 模型套餐对比</h1>
+      <p class="text-sm text-slate-500 mt-0.5">MiniMax · 智谱 · Kimi · 通义 · 豆包 · 文心 · 混元 · 小米 · 百川 · 星火</p>
+    </div>
+    <nav class="flex flex-wrap items-center gap-1 text-sm">
+      <a href="#insight"  class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">核心洞察</a>
+      <a href="#overview" class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">单表横评</a>
+      <a href="#panorama" class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">厂商全景</a>
+      <a href="#matrix"   class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">能力关联</a>
+      <a href="#price"    class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">价格速查</a>
+      <a href="#details"  class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">厂商详情</a>
+      <a href="#source"   class="px-3 py-1.5 rounded-md hover:bg-slate-100 text-slate-600">数据来源</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-6 py-10 space-y-16">
+
+  <!-- ===================== 核心洞察 ===================== -->
+  <section id="insight" class="scroll-mt-24">
+    <div class="flex items-baseline justify-between mb-5">
+      <h2 class="text-2xl font-semibold text-slate-900">核心洞察：三种计费模式</h2>
+      <span class="text-xs text-slate-400">更新 2026-06-14</span>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-semibold text-slate-900">① 订阅制编程</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-slate-900 text-white">主流</span>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-3">¥/月 打包价，含月度额度 + 编程工具官方支持。面向<strong class="text-slate-800">重度编程用户</strong>。</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-spark-soft text-spark">星火</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">混元</span>
+        </div>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-semibold text-slate-900">② API 按量付费</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-slate-500 text-white">集成</span>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-3">按 token 计价，<strong class="text-slate-800">无月度上限</strong>。面向 API 集成开发者，成本随用量浮动。</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-kimi-soft text-kimi">Kimi</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+      </div>
+      <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-semibold text-slate-900">③ 全部已归类 ✓</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-600 text-white">tvly 补全</span>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-3">tvly 搜索补全后，10 厂商计费模式<strong>全部明确</strong>（智谱/混元/文心/小米缺口已填）。订阅制编程达 <strong class="text-slate-800">7 家</strong>。</p>
+        <div class="text-xs text-emerald-800">原"待定"的混元现已归订阅制（TokenHub Coding Plan）。</div>
+      </div>
+    </div>
+
+    <div class="mt-4 rounded-lg bg-amber-50 border border-amber-200 px-4 py-3 text-sm text-amber-900">
+      <strong>关键：</strong>订阅制（MiniMax/智谱/豆包/通义/小米）与按量付费（Kimi/文心/百川）是<strong>不同物种</strong>——前者打包价适合重度编程，后者无月度上限适合集成。同量级下，按量 API 成本是订阅制的 100-1000 倍。
+    </div>
+  </section>
+
+  <!-- ===================== 单表横评 ===================== -->
+  <section id="overview" class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-2">单表横评</h2>
+    <p class="text-sm text-slate-500 mb-4">10 厂商 × 多维属性一表总览。<strong>纵向厂商，横向属性</strong>。→ 横向滚动查看全部维度。<span class="text-emerald-600">✓ 支持</span> / <span class="text-slate-400">✗ 不支持</span> / <span class="text-slate-400">— 未明确</span> / <span class="text-amber-600">⚠ 部分或待确认</span>。输入列顺序 图/视/音，生成列顺序 图/语/视。</p>
+
+    <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+      <table class="w-full text-xs whitespace-nowrap">
+        <thead>
+          <tr class="bg-slate-50 text-slate-500 text-left">
+            <th class="px-3 py-3 font-medium sticky left-0 bg-slate-50 z-10">厂商</th>
+            <th class="px-3 py-3 font-medium">计费</th>
+            <th class="px-3 py-3 font-medium">价格</th>
+            <th class="px-3 py-3 font-medium">主力模型</th>
+            <th class="px-3 py-3 font-medium">上下文</th>
+            <th class="px-3 py-3 font-medium text-center">输入<br>图/视/音</th>
+            <th class="px-3 py-3 font-medium text-center">生成<br>图/语/视</th>
+            <th class="px-3 py-3 font-medium text-center">Claude<br>Code</th>
+            <th class="px-3 py-3 font-medium text-center">Cline/<br>Cursor</th>
+            <th class="px-3 py-3 font-medium">自研工具</th>
+            <th class="px-3 py-3 font-medium text-center">MCP</th>
+            <th class="px-3 py-3 font-medium">定位</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          <!-- MiniMax -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-minimax sticky left-0 bg-white z-10">MiniMax</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">¥49/119/469</td>
+            <td class="px-3 py-2.5">M3</td>
+            <td class="px-3 py-2.5 font-medium">1M</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-slate-400">—</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">MiniMax Code</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 套餐内</td>
+            <td class="px-3 py-2.5 text-slate-500">多模态生成最全</td>
+          </tr>
+          <!-- 智谱 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-zhipu sticky left-0 bg-white z-10">智谱 Zhipu</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">¥49/149/469</td>
+            <td class="px-3 py-2.5">GLM-5.2（1T）</td>
+            <td class="px-3 py-2.5 font-medium">1M <span class="text-slate-400">[1m]</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5 text-slate-400">—</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 100-4000/月</td>
+            <td class="px-3 py-2.5 text-slate-500">代码 + 智能体</td>
+          </tr>
+          <!-- 通义 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-qwen sticky left-0 bg-white z-10">通义 Qwen</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">Pro ¥200/月起</td>
+            <td class="px-3 py-2.5">Qwen3-Max（480B）</td>
+            <td class="px-3 py-2.5 font-medium">1M 原生</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">Qwen Code</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-slate-500">综合领跑，数学视觉</td>
+          </tr>
+          <!-- 豆包 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-doubao sticky left-0 bg-white z-10">豆包 Doubao</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">Lite ¥8.91/月起</td>
+            <td class="px-3 py-2.5">Doubao-1.5-pro / Seed-2.0-Code</td>
+            <td class="px-3 py-2.5">256K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span> <span class="text-slate-400">多镜头</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5 text-slate-400">—</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ MCP+A2A</td>
+            <td class="px-3 py-2.5 text-slate-500">性价比 + 高清视频</td>
+          </tr>
+          <!-- 小米 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-xiaomi sticky left-0 bg-white z-10">小米 MiMo</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">¥39/99/659</td>
+            <td class="px-3 py-2.5">MiMo-V2.5-Pro（1T/42B）</td>
+            <td class="px-3 py-2.5 font-medium">1M 原生</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">MiMo Code</td>
+            <td class="px-3 py-2.5 text-center text-amber-600">⚠ 未明确</td>
+            <td class="px-3 py-2.5 text-slate-500">全模态 + MIT 开源</td>
+          </tr>
+          <!-- 星火 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-spark sticky left-0 bg-white z-10">星火 Spark</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">Token Plan ¥160/月起</td>
+            <td class="px-3 py-2.5">X2（293B）/ 4.0 Ultra</td>
+            <td class="px-3 py-2.5">128K / 256K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ Anthropic</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">AstronClaw</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 星辰 Agent</td>
+            <td class="px-3 py-2.5 text-slate-500">语音 + 医疗教育</td>
+          </tr>
+          <!-- 混元 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-hunyuan sticky left-0 bg-white z-10">混元 Hunyuan</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-900 text-white">订阅</span></td>
+            <td class="px-3 py-2.5">Hy3 ¥28/月起</td>
+            <td class="px-3 py-2.5">Hunyuan-Turbos（389B/52B）</td>
+            <td class="px-3 py-2.5">256K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-slate-400">—</span>/<span class="text-slate-400">—</span>/<span class="text-slate-400">—</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 双端点</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">CodeBuddy</td>
+            <td class="px-3 py-2.5 text-center text-amber-600">⚠ 未明确</td>
+            <td class="px-3 py-2.5 text-slate-500">MoE + TokenHub 聚合</td>
+          </tr>
+          <!-- Kimi -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-kimi sticky left-0 bg-white z-10">Kimi</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-500 text-white">API</span></td>
+            <td class="px-3 py-2.5">¥6.5/M 入 · 27/M 出</td>
+            <td class="px-3 py-2.5">kimi-k2.7-code</td>
+            <td class="px-3 py-2.5">256K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-slate-400">✗</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-slate-400">✗</span>/<span class="text-slate-400">✗</span>/<span class="text-slate-400">✗</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓/✓</td>
+            <td class="px-3 py-2.5">Kimi CLI</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 搜¥0.03/次</td>
+            <td class="px-3 py-2.5 text-slate-500">长文本 + 长程任务</td>
+          </tr>
+          <!-- 文心 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-ernie sticky left-0 bg-white z-10">文心 ERNIE</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-500 text-white">API</span> <span class="text-xs text-emerald-600">C端免费</span></td>
+            <td class="px-3 py-2.5">¥2.8/M 入</td>
+            <td class="px-3 py-2.5">ERNIE 5.0（2.4T）</td>
+            <td class="px-3 py-2.5">128K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span>/<span class="text-emerald-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 千帆聚合</td>
+            <td class="px-3 py-2.5 text-center text-amber-600">⚠/✓</td>
+            <td class="px-3 py-2.5 text-slate-400">—</td>
+            <td class="px-3 py-2.5 text-center text-emerald-600">✓ 国内首家</td>
+            <td class="px-3 py-2.5 text-slate-500">中文 + 百度生态</td>
+          </tr>
+          <!-- 百川 -->
+          <tr class="hover:bg-slate-50">
+            <td class="px-3 py-2.5 font-medium text-baichuan sticky left-0 bg-white z-10">百川 Baichuan</td>
+            <td class="px-3 py-2.5"><span class="text-xs px-1.5 py-0.5 rounded bg-slate-500 text-white">API</span></td>
+            <td class="px-3 py-2.5">¥0.01-0.1/M · 送80元</td>
+            <td class="px-3 py-2.5">Baichuan4 / 医疗 M3</td>
+            <td class="px-3 py-2.5">128K / 32K</td>
+            <td class="px-3 py-2.5 text-center"><span class="text-amber-600">✓</span>/<span class="text-amber-600">✓</span>/<span class="text-amber-600">✓</span> <span class="text-slate-400">中</span></td>
+            <td class="px-3 py-2.5 text-center"><span class="text-amber-600">✓</span>/<span class="text-amber-600">✓</span>/<span class="text-amber-600">✓</span></td>
+            <td class="px-3 py-2.5 text-center text-amber-600">⚠ OpenAI 兼容</td>
+            <td class="px-3 py-2.5 text-center text-amber-600">⚠/⚠</td>
+            <td class="px-3 py-2.5 text-slate-400">—</td>
+            <td class="px-3 py-2.5 text-center text-slate-400">✗ 无</td>
+            <td class="px-3 py-2.5 text-slate-500">通用底座 + 医疗</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-4 grid sm:grid-cols-3 gap-3 text-xs">
+      <div class="rounded-lg border border-slate-200 bg-white p-3">
+        <div class="font-medium text-slate-700 mb-1">订阅制编程（7 家）</div>
+        <div class="text-slate-500">MiniMax / 智谱 / 通义 / 豆包 / 小米 / 星火 / 混元 — 月费打包，重度编程首选</div>
+      </div>
+      <div class="rounded-lg border border-slate-200 bg-white p-3">
+        <div class="font-medium text-slate-700 mb-1">API 按量（2 家）</div>
+        <div class="text-slate-500">Kimi / 百川 — 无月度上限，API 集成</div>
+      </div>
+      <div class="rounded-lg border border-slate-200 bg-white p-3">
+        <div class="font-medium text-slate-700 mb-1">C 端 + 聚合（1 家）</div>
+        <div class="text-slate-500">文心 — ERNIE 走 API + C 端免费；千帆 Coding Plan 聚合第三方模型</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 厂商全景（关联关系） ===================== -->
+  <section id="panorama" class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-2">厂商全景 · 集团归属与定位</h2>
+    <p class="text-sm text-slate-500 mb-6">10 厂商按集团分色。每张卡片含计费模式、主力模型、核心能力、定位标签——这是跨厂商关联的全景视图。</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+      <!-- MiniMax -->
+      <div class="rounded-xl border-2 border-minimax-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">MiniMax</div>
+            <div class="text-xs text-slate-400">MiniMax（独立公司）</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-minimax text-white">订阅制</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"多模态生成最全 + 性价比订阅"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">M3（旗舰）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥49 / 119 / 469</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-minimax">1M ✓</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持</span></div>
+        </div>
+      </div>
+
+      <!-- 智谱 -->
+      <div class="rounded-xl border-2 border-zhipu-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">智谱 Zhipu</div>
+            <div class="text-xs text-slate-400">智谱 AI</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-zhipu text-white">订阅制</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"代码生成强劲，原生融合推理/智能体"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">GLM-5.2（1T）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥49 / 149 / 469</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-zhipu">1M（[1m] 后缀）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持</span></div>
+        </div>
+      </div>
+
+      <!-- 通义 -->
+      <div class="rounded-xl border-2 border-qwen-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">通义千问 Qwen</div>
+            <div class="text-xs text-slate-400">阿里巴巴</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-qwen text-white">订阅制</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"综合能力领跑，百万级上下文，强数学视觉推理"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">Qwen3-Max/Coder（480B）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">Pro ¥200/月起</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-qwen">1M ✓ 原生</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持</span></div>
+        </div>
+      </div>
+
+      <!-- 豆包 -->
+      <div class="rounded-xl border-2 border-doubao-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">豆包 Doubao</div>
+            <div class="text-xs text-slate-400">字节跳动（火山引擎）</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-doubao text-white">订阅制</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"性价比高，多镜头叙事高清视频生成"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">Doubao-1.5-pro / Seed-2.0-Code</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">Lite ¥8.91/月起</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">256K</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持（10+）</span></div>
+        </div>
+      </div>
+
+      <!-- 小米 -->
+      <div class="rounded-xl border-2 border-xiaomi-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">小米 MiMo</div>
+            <div class="text-xs text-slate-400">小米</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-xiaomi text-white">订阅制</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"全模态 + 1M 上下文，开源 MIT，跟进 DeepSeek 定价"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">MiMo-V2.5-Pro（1T/42B）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥39 / 99 / 329 / 659</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-xiaomi">1M ✓ 原生</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持 + MiMo Code</span></div>
+        </div>
+      </div>
+
+      <!-- Kimi -->
+      <div class="rounded-xl border-2 border-kimi-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">Kimi</div>
+            <div class="text-xs text-slate-400">月之暗面</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-kimi text-white">API 按量</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"长文本处理，长程任务规划，复杂指令遵循"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">kimi-k2.7-code</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥6.5/M 输入</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">256K</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-500">输入（图视），无生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持</span></div>
+        </div>
+      </div>
+
+      <!-- 文心 -->
+      <div class="rounded-xl border-2 border-ernie-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">文心 ERNIE</div>
+            <div class="text-xs text-slate-400">百度</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-ernie text-white">API + C端免费</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"中文理解准确率前列，百度生态实时搜索 + 多模态"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">ERNIE 5.0（2.4T 全模态）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥2.8/M + 福利包 ¥29/800</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">128K</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入 + 全生成</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">千帆 Coding Plan ✓</span></div>
+        </div>
+      </div>
+
+      <!-- 混元 -->
+      <div class="rounded-xl border-2 border-hunyuan-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">混元 Hunyuan</div>
+            <div class="text-xs text-slate-400">腾讯</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-hunyuan text-white">订阅制（TokenHub）</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"MoE 架构，复杂逻辑推理、多轮对话"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">Hunyuan-Turbos（389B/52B）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">Hy3 ¥28/月起</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">256K</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">输入（图视音）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">OpenAI+Anthropic 双端点</span></div>
+        </div>
+        <div class="mt-3 text-xs text-hunyuan-700 bg-hunyuan-soft rounded px-2 py-1">TokenHub 聚合 HY 2.0/MiniMax-M2.5/Kimi-K2.5/GLM-5，Anthropic 端点可用 Claude Code。</div>
+      </div>
+
+      <!-- 百川 -->
+      <div class="rounded-xl border-2 border-baichuan-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">百川 Baichuan</div>
+            <div class="text-xs text-slate-400">百川智能</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-baichuan text-white">API 按量</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"通用底座全面，开源基准优异，医疗 M 系列突出"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">Baichuan4 / 医疗 M3（2350亿）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">¥0.01-0.1/M</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">128K / 32K</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-amber-600">输入（可靠度中）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-amber-600">OpenAI 兼容端点</span></div>
+        </div>
+      </div>
+
+      <!-- 星火 -->
+      <div class="rounded-xl border-2 border-spark-ring bg-white p-5">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <div class="font-semibold text-slate-900">星火 Spark</div>
+            <div class="text-xs text-slate-400">科大讯飞</div>
+          </div>
+          <span class="text-xs px-2 py-1 rounded-full bg-spark text-white">订阅制 + API</span>
+        </div>
+        <div class="text-xs text-slate-500 mb-3 italic">"语音同传、医疗、教育垂直，国产算力（星火 X2）"</div>
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between"><span class="text-slate-400">主力</span><span class="font-medium text-slate-700">Spark 4.0 Ultra / 星火 X2（293B）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">价格</span><span class="font-medium text-slate-700">Token Plan ¥160/月起</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">上下文</span><span class="font-medium text-slate-700">128K（Pro）/ 256K（平台层）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">多模态</span><span class="font-medium text-slate-700">全（分散多产品线）</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">编程工具</span><span class="font-medium text-emerald-600">官方全支持（含 Anthropic 端点）</span></div>
+        </div>
+        <div class="mt-3 text-xs text-spark-700 bg-spark-soft rounded px-2 py-1">Astron Token Plan 兼容 Claude Code（Anthropic 协议）。X2：AIME 95.7 国产夺冠。</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== 能力关联矩阵 ===================== -->
+  <section id="matrix" class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-2">能力关联矩阵</h2>
+    <p class="text-sm text-slate-500 mb-6">按能力维度列出支持的厂商——横向看哪个能力哪些厂商具备，纵向看厂商间的关联聚类。</p>
+
+    <!-- 多模态输入 -->
+    <h3 class="text-sm font-medium text-slate-500 uppercase tracking-wider mb-3">多模态输入</h3>
+    <div class="space-y-2 mb-8">
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">图像输入</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-kimi-soft text-kimi">Kimi</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">混元</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+        <span class="ml-auto text-xs text-emerald-600 font-medium shrink-0">9/10 ✓</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">视频输入</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-kimi-soft text-kimi">Kimi <span class="opacity-60">限 k2.6+</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">混元</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+        <span class="ml-auto text-xs text-emerald-600 font-medium shrink-0">9/10 ✓</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">音频输入</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">混元</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+        <span class="ml-auto text-xs text-amber-600 font-medium shrink-0">7/10（MiniMax/Kimi 未提）</span>
+      </div>
+    </div>
+
+    <!-- 多模态生成 -->
+    <h3 class="text-sm font-medium text-slate-500 uppercase tracking-wider mb-3">多模态生成</h3>
+    <div class="space-y-2 mb-8">
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">图像生成</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+        <span class="ml-auto text-xs text-emerald-600 font-medium shrink-0">7/10 ✓（Kimi✗）</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">语音生成</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川</span>
+        </div>
+        <span class="ml-auto text-xs text-emerald-600 font-medium shrink-0">7/10 ✓</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">视频生成</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax <span class="opacity-60">Max3/Ultra5 日</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包 <span class="opacity-60">多镜头</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+        </div>
+        <span class="ml-auto text-xs text-amber-600 font-medium shrink-0">6/10（豆包最强）</span>
+      </div>
+    </div>
+
+    <!-- 编程工具 -->
+    <h3 class="text-sm font-medium text-slate-500 uppercase tracking-wider mb-3">编程工具兼容</h3>
+    <div class="space-y-2 mb-8">
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">Claude Code</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱</span>
+          <span class="text-xs px-2 py-1 rounded bg-kimi-soft text-kimi">Kimi</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-doubao-soft text-doubao">豆包</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">混元 <span class="opacity-60">兼容</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-ernie-soft text-ernie">文心 <span class="opacity-60">理论</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-baichuan-soft text-baichuan">百川 <span class="opacity-60">兼容</span></span>
+        </div>
+        <span class="ml-auto text-xs text-emerald-600 font-medium shrink-0">9/10</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">自研编程 CLI</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax Code</span>
+          <span class="text-xs px-2 py-1 rounded bg-kimi-soft text-kimi">Kimi CLI</span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">Qwen Code</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">MiMo Code</span>
+          <span class="text-xs px-2 py-1 rounded bg-hunyuan-soft text-hunyuan">CodeBuddy</span>
+        </div>
+        <span class="ml-auto text-xs text-slate-500 font-medium shrink-0">5/10 有自研</span>
+      </div>
+      <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3">
+        <span class="text-sm font-medium text-slate-700 w-28 shrink-0">1M 长上下文</span>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs px-2 py-1 rounded bg-minimax-soft text-minimax">MiniMax</span>
+          <span class="text-xs px-2 py-1 rounded bg-zhipu-soft text-zhipu">智谱 <span class="opacity-60">[1m]</span></span>
+          <span class="text-xs px-2 py-1 rounded bg-qwen-soft text-qwen">通义</span>
+          <span class="text-xs px-2 py-1 rounded bg-xiaomi-soft text-xiaomi">小米</span>
+        </div>
+        <span class="ml-auto text-xs text-slate-500 font-medium shrink-0">4/10 达 1M</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 价格速查 ===================== -->
+  <section id="price" class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-2">价格速查</h2>
+    <p class="text-sm text-slate-500 mb-6">订阅制按月费；API 按量按 token。注意计费模式不同，直接比数字无意义。</p>
+
+    <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="bg-slate-50 text-slate-500 text-left">
+            <th class="px-4 py-3 font-medium">厂商</th>
+            <th class="px-4 py-3 font-medium">计费</th>
+            <th class="px-4 py-3 font-medium">入门档</th>
+            <th class="px-4 py-3 font-medium">主力档</th>
+            <th class="px-4 py-3 font-medium">顶配档</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-minimax">MiniMax</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3">¥49/月</td><td class="px-4 py-3">¥119/月</td><td class="px-4 py-3">¥469/月</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-xiaomi">小米 MiMo</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3">¥39/月</td><td class="px-4 py-3">¥99/月</td><td class="px-4 py-3">¥659/月</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-qwen">通义 Qwen</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3 text-slate-400">Lite 已停</td><td class="px-4 py-3">¥200/月起</td><td class="px-4 py-3 text-slate-400">—</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-doubao">豆包 Doubao</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3">¥8.91/月起</td><td class="px-4 py-3 text-slate-400">Pro 未明</td><td class="px-4 py-3 text-slate-400">—</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-zhipu">智谱 Zhipu</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3">¥49/月</td><td class="px-4 py-3">¥149/月</td><td class="px-4 py-3">¥469/月</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-kimi">Kimi</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-500 text-white">API</span></td><td class="px-4 py-3 text-slate-500" colspan="3">¥6.5/M 输入 · ¥27/M 输出（k2.7-code）· 无月度上限</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-ernie">文心 ERNIE</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-500 text-white">API</span></td><td class="px-4 py-3 text-slate-500" colspan="3">¥2.8/M 输入 · 福利包 ¥29/800 月 · C 端会员免费</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-baichuan">百川 Baichuan</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-500 text-white">API</span></td><td class="px-4 py-3 text-slate-500" colspan="3">¥0.01-0.1/M · 新用户送 80 元（~1000 万 token）</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-hunyuan">混元 Hunyuan</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3" colspan="3">TokenHub Coding Plan（聚合 HY/MiniMax/Kimi/GLM）+ Hy3 Token Plan ¥28/月起</td></tr>
+          <tr class="hover:bg-slate-50"><td class="px-4 py-3 font-medium text-spark">星火 Spark</td><td class="px-4 py-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-900 text-white">订阅</span></td><td class="px-4 py-3">¥160/月（活动 8 折）</td><td class="px-4 py-3">¥420（7 折）</td><td class="px-4 py-3">¥1,200（6 折）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-4 rounded-lg bg-rose-50 border border-rose-200 px-4 py-3 text-sm text-rose-900">
+      <strong>口径警告：</strong>不同厂商 "token" 口径不同——智谱 prompt 含完整上下文、MiniMax 是 M3 token、Kimi 是 API token。归一化"亿 token/月"仅作量级参考，不代表等价购买力。
+    </div>
+  </section>
+
+  <!-- ===================== 各厂商详情 ===================== -->
+  <section id="details" class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-5">各厂商详情</h2>
+    <div class="space-y-3" id="vendor-details">
+      <!-- 由下方脚本注入，或直接静态写 -->
+    </div>
+  </section>
+
+  <!-- ===================== 选型建议 ===================== -->
+  <section class="scroll-mt-24">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-5">选型建议</h2>
+    <div class="grid md:grid-cols-2 gap-3 text-sm">
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">01</span>
+        <div><div class="font-medium text-slate-800">日常重度编程（Claude Code）</div><div class="text-slate-500 text-xs mt-0.5">→ MiniMax Max / 豆包 Pro / 智谱 Pro / 小米 Standard（订阅制打包价）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">02</span>
+        <div><div class="font-medium text-slate-800">极致性价比入门</div><div class="text-slate-500 text-xs mt-0.5">→ 豆包 Lite ¥8.91/月 或 小米 Lite ¥39/月（含多模态）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">03</span>
+        <div><div class="font-medium text-slate-800">需要视频/图像生成</div><div class="text-slate-500 text-xs mt-0.5">→ 豆包（多镜头视频）/ MiniMax（Max+）/ 通义 / 小米（Kimi/文心 API 无或弱）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">04</span>
+        <div><div class="font-medium text-slate-800">需要 1M 超长上下文</div><div class="text-slate-500 text-xs mt-0.5">→ MiniMax / 通义 / 小米（原生 1M）或 智谱 glm-5.2[1m]</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">05</span>
+        <div><div class="font-medium text-slate-800">API 集成 / 可控调用</div><div class="text-slate-500 text-xs mt-0.5">→ Kimi（Anthropic+OpenAI 双协议）/ 文心 / 百川（按量付费）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">06</span>
+        <div><div class="font-medium text-slate-800">中文问答 / 搜索（非编程）</div><div class="text-slate-500 text-xs mt-0.5">→ 文心（C 端免费 + 百度搜索生态）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">07</span>
+        <div><div class="font-medium text-slate-800">医疗垂直领域</div><div class="text-slate-500 text-xs mt-0.5">→ 百川 Baichuan-M3（HealthBench 开源最强 65.1）</div></div>
+      </div>
+      <div class="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+        <span class="text-slate-400 font-mono text-xs mt-0.5">08</span>
+        <div><div class="font-medium text-slate-800">开源 / 本地部署</div><div class="text-slate-500 text-xs mt-0.5">→ 小米 MiMo（MIT）/ 百川（4090 单卡）/ 通义 Qwen（开源活跃）</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 数据来源 ===================== -->
+  <section id="source" class="scroll-mt-24 pt-8 border-t border-slate-200">
+    <h2 class="text-lg font-semibold text-slate-900 mb-4">数据来源与缺口</h2>
+    <div class="grid md:grid-cols-2 gap-6 text-sm">
+      <div>
+        <h3 class="text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">来源文档（每厂商 raw + comparison）</h3>
+        <ul class="space-y-1 text-slate-600 text-xs">
+          <li>· <a href="minimax/" class="text-minimax underline">minimax/</a> 用户提供套餐页文案</li>
+          <li>· <a href="zhipu/" class="text-zhipu underline">zhipu/</a> 用户提供 + docs.bigmodel.cn 官方</li>
+          <li>· <a href="kimi/" class="text-kimi underline">kimi/</a> platform.kimi.com 官方</li>
+          <li>· <a href="qwen/" class="text-qwen underline">qwen/</a> 阿里云百炼 + qwen.ai</li>
+          <li>· <a href="doubao/" class="text-doubao underline">doubao/</a> 火山方舟 + 第三方</li>
+          <li>· <a href="ernie/" class="text-ernie underline">ernie/</a> 千帆 + ERNIE 博客</li>
+          <li>· <a href="hunyuan/" class="text-hunyuan underline">hunyuan/</a> 腾讯云 + HF/arXiv</li>
+          <li>· <a href="xiaomi/" class="text-xiaomi underline">xiaomi/</a> mimo.mi.com + 36Kr</li>
+          <li>· <a href="baichuan/" class="text-baichuan underline">baichuan/</a> platform.baichuan-ai.com</li>
+          <li>· <a href="INDEX.md" class="text-slate-700 underline">INDEX.md</a>（本页 markdown 版，含完整矩阵）</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">明确缺口（未找到，勿当作事实）</h3>
+        <ul class="space-y-1 text-slate-600 text-xs">
+          <li>· 智谱 GLM Coding Plan 各档月费 — 登录态 SPA</li>
+          <li>· 混元 计费模式 / 价格 — 未找到</li>
+          <li>· 星火 全部维度 — 503 错误（供应商熔断），待重试</li>
+          <li>· 文心 Claude Code/Cline 官方兼容声明 — 仅理论支持</li>
+          <li>· 小米 Credit 与 Token 兑换率 — 未明确</li>
+          <li>· 各厂商联网搜索/MCP 每日硬上限</li>
+          <li>· 套餐内是否含生成额度（智谱 CogView/CogVideoX）</li>
+        </ul>
+        <p class="text-xs text-slate-400 mt-3">归一化月度 token 为估算，标了假设与可靠度，仅作量级参考。搜索期间 WebSearch 速率限制部分生效，部分数据来自第三方需核实。详见各 comparison.md。</p>
+      </div>
+    </div>
+    <p class="text-center text-xs text-slate-400 mt-10">数据收集于 2026-06-14 · 各厂商套餐迭代频繁，以官方页面为准 · 10 厂商 × 6 维度</p>
+  </section>
+
+</main>
+
+<script>
+  // 各厂商详情数据（折叠面板）
+  const vendors = [
+    {
+      name: 'MiniMax', color: 'minimax', tag: '订阅制', sub: 'Plus / Max / Ultra',
+      body: `<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">Plus</th><th class="py-2 px-4 font-medium">Max</th><th class="py-2 px-4 font-medium">Ultra</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">价格</td><td class="py-2 px-4 font-medium">¥49/月</td><td class="py-2 px-4 font-medium">¥119/月</td><td class="py-2 px-4 font-medium">¥469/月</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">M3 月度</td><td class="py-2 px-4">~6 亿</td><td class="py-2 px-4">~18 亿</td><td class="py-2 px-4">~71 亿</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Agent 并发</td><td class="py-2 px-4">3-4</td><td class="py-2 px-4">4-5</td><td class="py-2 px-4">6-7</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">视频生成</td><td class="py-2 px-4 text-slate-400">✗</td><td class="py-2 px-4">3 条/日</td><td class="py-2 px-4">5 条/日</td></tr>
+        </tbody></table></div>
+        <p class="text-xs text-slate-500 mt-3">全档：1M 上下文 · 图像/视频输入 · 图像/语音/音乐生成 · MiniMax Code。详见 <a href="minimax/comparison.md" class="text-minimax underline">comparison.md</a></p>`
+    },
+    {
+      name: '智谱 Zhipu', color: 'zhipu', tag: '订阅制 · GLM Coding Plan', sub: 'Lite / Pro / Max',
+      body: `<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">Lite</th><th class="py-2 px-4 font-medium">Pro</th><th class="py-2 px-4 font-medium">Max</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">价格</td><td class="py-2 px-4 text-amber-600" colspan="3">未找到（登录态 SPA）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">5h 窗口</td><td class="py-2 px-4">~80 prompts</td><td class="py-2 px-4">~400</td><td class="py-2 px-4">~1600</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">每周窗口</td><td class="py-2 px-4">~400</td><td class="py-2 px-4">~2000</td><td class="py-2 px-4">~8000</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">月度上限（1倍）</td><td class="py-2 px-4">~7 亿</td><td class="py-2 px-4">~35 亿</td><td class="py-2 px-4">~141 亿</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">MCP/月</td><td class="py-2 px-4">100</td><td class="py-2 px-4">1000</td><td class="py-2 px-4">4000</td></tr>
+        </tbody></table></div>
+        <div class="mt-3 text-xs text-slate-500 space-y-1"><p>主力：GLM-5.2（1T）/ 4.7 / 4.5-Air。<code class="bg-slate-100 px-1 rounded">glm-5.2[1m]</code> 开 1M。系数：5.2 高峰 3 倍/非高峰 2 倍（福利期至 2026-09 非高峰 1 倍）。多模态最全。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="zhipu/comparison.md" class="text-zhipu underline">comparison.md</a></p>`
+    },
+    {
+      name: '通义千问 Qwen', color: 'qwen', tag: '订阅制 · 阿里云百炼', sub: 'Lite 已停 / Pro 进行中',
+      body: `<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">详情</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">Lite 基础版</td><td class="py-2 px-4">2026-03-20 停新购，04-13 停续费</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Pro 专业版</td><td class="py-2 px-4">¥39.9 首月 → ¥100 次月 → ¥200/月起。90,000 次/月</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Token Plan</td><td class="py-2 px-4">¥198/月（替代方案）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">主力模型</td><td class="py-2 px-4">Qwen3-Max / Coder-Plus（480B/350B）、Qwen3.7、Qwen2.5-1M</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">长上下文</td><td class="py-2 px-4 font-medium text-qwen">1M（原生，Qwen3.7 / 2.5-1M）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">编程工具</td><td class="py-2 px-4">Qwen Code、Claude Code、Cursor、Cline、Roo、OpenClaw（官方全支持）</td></tr>
+        </tbody></table></div>
+        <p class="text-xs text-slate-500 mt-3">多模态全（图视音输入 + 图语视生成，Qwen-Omni 全模态）。详见 <a href="qwen/comparison.md" class="text-qwen underline">comparison.md</a></p>`
+    },
+    {
+      name: '豆包 Doubao', color: 'doubao', tag: '订阅制 · 火山方舟 Coding Plan', sub: '字节跳动',
+      body: `<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">详情</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">Coding Plan Lite</td><td class="py-2 px-4">¥8.91/月起（限时 9.9）。额度 10+ 工具共享</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Coding Plan Pro</td><td class="py-2 px-4">价格为 Claude Max 数倍（具体未明）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">C 端会员</td><td class="py-2 px-4">标准 ¥68 / 加强 ¥200 / 专业 ¥500（2026-05 上线）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">API</td><td class="py-2 px-4">Doubao-Seed-2.0-pro ¥3.2/M 输入、¥16/M 输出</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">主力模型</td><td class="py-2 px-4">Doubao-1.5-pro（MoE）、Seed-2.0-Code（编程）、Seedance 2.0</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">长上下文</td><td class="py-2 px-4">256K（1.8 旗舰）/ 128K（基础）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">编程工具</td><td class="py-2 px-4">Claude Code、Cursor、OpenClaw + 10+ 工具（官方）。MCP + A2A 协议</td></tr>
+        </tbody></table></div>
+        <p class="text-xs text-slate-500 mt-3">多模态：四模态输入 + 多镜头视频生成（5-10 秒）。详见 <a href="doubao/comparison.md" class="text-doubao underline">comparison.md</a></p>`
+    },
+    {
+      name: '小米 MiMo', color: 'xiaomi', tag: '订阅制 · Token 套餐', sub: '小米',
+      body: `<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">套餐</th><th class="py-2 px-4 font-medium">月费</th><th class="py-2 px-4 font-medium">Credit 配额</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">Lite</td><td class="py-2 px-4 font-medium">¥39</td><td class="py-2 px-4">~5 亿（95% 缓存命中）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Standard</td><td class="py-2 px-4 font-medium">¥99</td><td class="py-2 px-4">~13 亿</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Pro</td><td class="py-2 px-4 font-medium">¥329</td><td class="py-2 px-4">—</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Max</td><td class="py-2 px-4 font-medium">¥659</td><td class="py-2 px-4">16 亿</td></tr>
+        </tbody></table></div>
+        <div class="mt-3 text-xs text-slate-500 space-y-1"><p>主力：MiMo-V2.5-Pro（1T/42B 激活 MoE）、V2-Omni（全模态）。</p><p>长上下文：<strong class="text-xiaomi">1M 原生</strong>，取消阶梯定价（256K 与 1M 同价）。</p><p>编程：Claude Code/Cline/Cursor/OpenClaw + MiMo Code（自研）。MIT 开源可本地部署。</p></div>
+        <p class="text-xs text-amber-600 mt-1">⚠ Credit 与 Token 兑换率未明确。详见 <a href="xiaomi/comparison.md" class="text-xiaomi underline">comparison.md</a></p>`
+    },
+    {
+      name: 'Kimi', color: 'kimi', tag: 'API 按量 · 无月度套餐', sub: '月之暗面 · k2.7-code',
+      body: `<p class="text-sm text-slate-600 mb-3">开放平台<strong>按 token 计价</strong>，无固定月度额度，限速按累计充值分 Tier（¥0→¥20,000，并发 1→1000）。</p>
+        <div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">模型</th><th class="py-2 px-4 font-medium">输入（缓存命中）</th><th class="py-2 px-4 font-medium">输入（未命中）</th><th class="py-2 px-4 font-medium">输出</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4">kimi-k2.7-code</td><td class="py-2 px-4">¥1.3/M</td><td class="py-2 px-4">¥6.5/M</td><td class="py-2 px-4">¥27/M</td></tr>
+        <tr><td class="py-2 pr-4">kimi-k2.6</td><td class="py-2 px-4">¥1.1/M</td><td class="py-2 px-4">¥6.5/M</td><td class="py-2 px-4">¥27/M</td></tr>
+        <tr><td class="py-2 pr-4">kimi-k2.5</td><td class="py-2 px-4">¥0.7/M</td><td class="py-2 px-4">¥4.0/M</td><td class="py-2 px-4">¥21/M</td></tr>
+        </tbody></table></div>
+        <div class="text-xs text-slate-500 space-y-1"><p>256K 上下文；图像/视频输入（视频仅 k2.6/k2.7-code）；<strong>无生成能力</strong>（API）。</p><p>联网搜索 ¥0.03/次（与思考模式不兼容）；12 官方工具；MCP 与魔搭合作。Claude Code/Cline/Roo 全官方支持（Anthropic + OpenAI 双协议）。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="kimi/comparison.md" class="text-kimi underline">comparison.md</a></p>`
+    },
+    {
+      name: '文心 ERNIE', color: 'ernie', tag: 'API 按量 + C 端免费', sub: '百度',
+      body: `<div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">详情</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">API 计价</td><td class="py-2 px-4">输入 ¥2.8/M（0.0028/千）、输出 ¥8.4/M</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">Token 福利包</td><td class="py-2 px-4">入门 ¥29/月、高端 ¥800/月（约 13 亿）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">C 端会员</td><td class="py-2 px-4 font-medium text-emerald-600">2025-04 起全面免费</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">主力模型</td><td class="py-2 px-4">ERNIE 5.0（2.4T 全模态）、4.5（424B/47B 激活）、4.0</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">长上下文</td><td class="py-2 px-4">128K（5.0，输出 8K）/ 32K（4.5/4.0）</td></tr>
+        </tbody></table></div>
+        <div class="text-xs text-slate-500 space-y-1"><p>多模态：原生全模态（图视音输入 + 全生成），NFSP 视频建模技术。</p><p>MCP：<strong>国内首家接入 MCP 平台</strong>，有 MCP 广场 + 百度专有 MCP（搜索/地图/网盘/电商）。</p><p class="text-amber-600">⚠ Claude Code/Cline 官方兼容声明未找到，仅理论支持（千帆 OpenAI 兼容接口）。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="ernie/comparison.md" class="text-ernie underline">comparison.md</a></p>`
+    },
+    {
+      name: '混元 Hunyuan', color: 'hunyuan', tag: '待定', sub: '腾讯 · MoE',
+      body: `<div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">详情</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">计费</td><td class="py-2 px-4 text-amber-600">未找到明确价格/编程订阅</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">主力模型</td><td class="py-2 px-4">Hunyuan-Turbos（389B 总/52B 激活，开源最大 MoE）、Large</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">长上下文</td><td class="py-2 px-4">256K（演进 16K→32K→256K）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">多模态</td><td class="py-2 px-4">图视音输入（格式/时长未明）</td></tr>
+        </tbody></table></div>
+        <div class="text-xs text-slate-500 space-y-1"><p>编程：OpenAI 兼容接口（腾讯云）+ <strong>CodeBuddy</strong>（VS Code/JetBrains 插件 + 独立 IDE）。</p><p>并发：5（混元生文）/ 3（3D 专业）/ 1（3D 极速），可购叠加包。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="hunyuan/comparison.md" class="text-hunyuan underline">comparison.md</a></p>`
+    },
+    {
+      name: '百川 Baichuan', color: 'baichuan', tag: 'API 按量 · 无订阅', sub: '百川智能 · 医疗突出',
+      body: `<div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">模型</th><th class="py-2 px-4 font-medium">价格</th><th class="py-2 px-4 font-medium">上下文</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4">Baichuan4-Turbo</td><td class="py-2 px-4">¥0.015/千（合计）</td><td class="py-2 px-4">32k</td></tr>
+        <tr><td class="py-2 pr-4">Baichuan4-Air</td><td class="py-2 px-4">¥0.00098/千（MoE 极致性价比）</td><td class="py-2 px-4">32k</td></tr>
+        <tr><td class="py-2 pr-4">Baichuan-M3（医疗）</td><td class="py-2 px-4">¥0.01 输 / ¥0.03 输</td><td class="py-2 px-4">32k</td></tr>
+        <tr><td class="py-2 pr-4">Baichuan3-Turbo-128k</td><td class="py-2 px-4">¥0.024/千</td><td class="py-2 px-4">128k</td></tr>
+        </tbody></table></div>
+        <div class="text-xs text-slate-500 space-y-1"><p>新用户送 80 元（~1000 万 tokens）。医疗 M3：2350 亿参数，HealthBench 65.1（开源最强）。</p><p>编程：OpenAI 兼容端点 <code class="bg-slate-100 px-1 rounded">api.baichuan-ai.com/v1</code>。开源 Baichuan2/7B/13B（4090 单卡本地部署）。</p><p class="text-amber-600">⚠ 无代码执行、无 MCP。多模态（Omni-1.5）可靠度中。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="baichuan/comparison.md" class="text-baichuan underline">comparison.md</a></p>`
+    },
+    {
+      name: '星火 Spark', color: 'spark', tag: '订阅制 · Astron Token Plan + API', sub: '科大讯飞 · 国产算力',
+      body: `<div class="rounded-lg bg-spark-soft border border-spark-ring px-4 py-3 text-sm text-spark-700 mb-3">星火有<strong>编程订阅套餐</strong>（Astron Token Plan），兼容 Claude Code（Anthropic 协议）+ Cursor/Cline。首次 503 失败，本次 web_reader 读官方文档补全。</div>
+        <div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">Token Plan</th><th class="py-2 px-4 font-medium">原价</th><th class="py-2 px-4 font-medium">活动价（至 7-02）</th><th class="py-2 px-4 font-medium">月积分</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4">标准</td><td class="py-2 px-4">¥200/月</td><td class="py-2 px-4 font-medium">¥160（8折）</td><td class="py-2 px-4">20,000</td></tr>
+        <tr><td class="py-2 pr-4">高级</td><td class="py-2 px-4">¥600/月</td><td class="py-2 px-4 font-medium">¥420（7折）</td><td class="py-2 px-4">60,000</td></tr>
+        <tr><td class="py-2 pr-4">尊享</td><td class="py-2 px-4">¥2,000/月</td><td class="py-2 px-4 font-medium">¥1,200（6折）</td><td class="py-2 px-4">200,000</td></tr>
+        </tbody></table></div>
+        <div class="overflow-x-auto mb-3"><table class="w-full text-sm"><thead><tr class="text-slate-500 text-left border-b border-slate-100"><th class="py-2 pr-4 font-medium">项目</th><th class="py-2 px-4 font-medium">详情</th></tr></thead><tbody class="divide-y divide-slate-50">
+        <tr><td class="py-2 pr-4 text-slate-500">主力模型</td><td class="py-2 px-4">Spark 4.0 Ultra（API 档位）+ 星火 X2（MoE 293B 深度推理，国产算力）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">端点</td><td class="py-2 px-4">Anthropic: <code class="bg-slate-100 px-1 rounded">.../anthropic</code> + OpenAI: <code class="bg-slate-100 px-1 rounded">.../v2</code></td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">编程工具</td><td class="py-2 px-4 font-medium text-emerald-600">Claude Code / Cursor / Cline / OpenCode 全官方支持</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">长上下文</td><td class="py-2 px-4">单模型 128K（Pro-128K）；Token Plan 平台层 256K</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">多模态</td><td class="py-2 px-4">全（图理解/生成、语音、视频，分散多产品线）</td></tr>
+        <tr><td class="py-2 pr-4 text-slate-500">API</td><td class="py-2 px-4">Lite 永久免费无限量；Ultra/Max/Pro 按量；并发 20 路</td></tr>
+        </tbody></table></div>
+        <div class="text-xs text-slate-500 space-y-1"><p>性能：星火 X2 AIME 2025: 95.7（仅次于 GPT-5.2）、MMLU Pro: 87.3（国产夺冠）。垂直：医疗/教育/汽车/智能体（星辰 Agent 平台）。</p><p>MCP：星辰 Agent 平台（高德/B站/联网/代码执行）+ mcp.xfyun.cn 广场。</p></div>
+        <p class="text-xs text-slate-500 mt-1">详见 <a href="spark/comparison.md" class="text-spark underline">comparison.md</a></p>`
+    },
+  ];
+
+  const container = document.getElementById('vendor-details');
+  vendors.forEach((v, i) => {
+    const details = document.createElement('details');
+    details.className = 'group rounded-xl border border-slate-200 bg-white overflow-hidden';
+    if (i === 0) details.open = true;
+    details.innerHTML = `
+      <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+        <span class="flex items-center gap-2 font-semibold text-slate-900">
+          <span class="w-2.5 h-2.5 rounded-full bg-${v.color}"></span>${v.name} · ${v.tag}
+          <span class="text-xs font-normal text-slate-400 ml-2">${v.sub}</span>
+        </span>
+        <svg class="w-4 h-4 text-slate-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      </summary>
+      <div class="px-5 pb-5">${v.body}</div>
+    `;
+    container.appendChild(details);
+  });
+</script>
+
+<!-- Tailwind JIT safelist: 确保脚本动态拼接的厂商色类名被生成 -->
+<div class="hidden bg-minimax bg-zhipu bg-kimi bg-qwen bg-doubao bg-ernie bg-hunyuan bg-xiaomi bg-baichuan bg-spark border-minimax border-zhipu border-kimi border-qwen border-doubao border-ernie border-hunyuan border-xiaomi border-baichuan border-spark"></div>
+</body>
+</html>
