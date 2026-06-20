@@ -1,7 +1,7 @@
 # 腾讯混元 Hunyuan（腾讯）— 对比与换算
 
-- 数据来源：[raw.md](raw.md)（agent 检索 + tvly 补全官方文档，2026-06-14）
-- 最后更新：2026-06-14
+- 数据来源：[raw.md](raw.md)（agent 检索 + tvly 补全官方文档，2026-06-14；§8 tvly 补全 2026-06-19）
+- 最后更新：2026-06-19
 
 ## 1. 基本信息
 
@@ -71,3 +71,15 @@
 > 混元原生工具 / MCP 支持官方文档未详述，需进一步确认。
 
 > TokenHub 聚合平台亦提供 MiniMax-M2.5 / Kimi-K2.5 / GLM-5 等模型，编程可跨厂商切换。
+
+## 8. 模型规格
+
+| 模型 | 架构 | 总参数 | 激活参数 | 发布 | 备注 |
+|------|------|--------|----------|------|------|
+| **Hunyuan 2.0 Think / Instruct** | — | 未公开 | 未公开 | 2025-11 | 当前官方旗舰（TurboS 升级为混元 2.0）；256K 上下文，复杂指令/长文/代码/Agent 全面增强 |
+| Hunyuan-TurboS | MoE | 未公开 | 未公开 | 2025 | 文本快思考基座；INDEX 旧表「389B/52B」实为 Hunyuan-Large 数据，TurboS 官方未公开 |
+| Hunyuan-Large | MoE | **389B** | **52B** | 2024-11 | 业界已开源最大 Transformer MoE；腾讯云仍提供，角色/通用任务 |
+
+> ⚠️ **INDEX.md 历史勘误**：旧版横评表标「Hunyuan-Turbos（389B/52B）」系张冠李戴——389B/52B 是开源的 **Hunyuan-Large**（2024-11）；闭源 **TurboS** 及新一代 **Hunyuan 2.0** 的参数官方均未公开。当前套餐主力应为 **Hunyuan 2.0**（2025-11）。
+>
+> 数据来源：[腾讯云混元产品概述](https://cloud.tencent.com)、[IT之家 Hunyuan-Large 2024-11](https://www.ithome.com)。可靠度：Large 389B/52B ✅ 官方开源；TurboS/2.0 ❗ 未公开。

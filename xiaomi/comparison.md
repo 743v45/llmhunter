@@ -1,7 +1,7 @@
 # 小米（小米大模型 MiLM/MiMo）— 对比与换算
 
-- 数据来源：[raw.md](raw.md)（agent 检索官方 + 第三方来源，2026-06-14）
-- 最后更新：2026-06-14
+- 数据来源：[raw.md](raw.md)（agent 检索官方 + 第三方来源，2026-06-14；§8 补全 2026-06-19）
+- 最后更新：2026-06-19
 
 ## 1. 基本信息
 
@@ -144,3 +144,14 @@
 - Miclaw AI Agent（系统级 AI Agent，2026-03-06 内测）
 
 > 豆豆搜索插件、知识库对接、Function Calling 已确认，但 MCP 未明确。代码执行确认（反复工具调用实测案例）。小米生态集成显著。来源：官方文档 + 第三方分析。可靠度：✅。
+
+## 8. 模型规格
+
+| 模型 | 架构 | 总参数 | 激活参数 | 发布 | 备注 |
+|------|------|--------|----------|------|------|
+| **MiMo-V2.5-Pro** | MoE | **1T** | **42B** | 2026-04 | 旗舰推理，专为 Agent/Coding 设计；Token Plan 1 Token = 2 Credits |
+| MiMo-V2-Omni | 原生全模态 | 1T | 42B | 2026-04 | 全模态（文/图/音/视），综合超 Gemini 3 Pro；Token Plan 1 Token = 1 Credit |
+| MiMo-V2.5-Flash | MoE | — | — | 2026-04 | 轻量快速版 |
+| MiMo-V2-TTS | Dense（TTS） | — | — | 2026 | 语音生成专用 |
+
+> MiMo-V2.5-Pro 数据来源：[小米官方 Token Plan FAQ](https://mimo.mi.com/docs/zh-CN/quick-start/faq/token-plan)、官方发布。可靠度：✅ 高（官方文档 + 发布会）。V2.5 系列共用 1T/42B 底座，差异在后训练与模态扩展。MIT 协议开源。
